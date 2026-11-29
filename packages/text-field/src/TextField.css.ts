@@ -30,6 +30,9 @@ export const field = recipe({
     transition: 'background-color 0.15s ease-in-out',
     selectors: {
       '&::placeholder': { color: vars.color.text.quaternary },
+      // 배경은 테마와 상관없이 밝은 색이라, text.primary가 흰색인 다크 테마에서는 inverse 글자를 쓴다
+      '[data-theme="dark"] &': { color: vars.color.text.inversePrimary },
+      '[data-theme="dark"] &::placeholder': { color: vars.color.text.inverseTertiary },
       '&:disabled': {
         backgroundColor: vars.color.fill.inverseWeak,
         backgroundImage: 'none',
