@@ -44,6 +44,10 @@ export const title = style({
   letterSpacing: vars.typography.letterSpacing.subtitleLarge,
   color: vars.color.text.primary,
   margin: 0,
+  selectors: {
+    // 다크 테마에서 모달 배경은 밝은 색이라 Figma처럼 inverse 글자를 쓴다
+    '[data-theme="dark"] &': { color: vars.color.text.inversePrimary },
+  },
 });
 
 export const description = style({
@@ -55,6 +59,9 @@ export const description = style({
   letterSpacing: vars.typography.letterSpacing.bodyMedium,
   color: vars.color.text.secondary,
   margin: 0,
+  selectors: {
+    '[data-theme="dark"] &': { color: vars.color.text.inverseSecondary },
+  },
 });
 
 export const buttonArea = recipe({
