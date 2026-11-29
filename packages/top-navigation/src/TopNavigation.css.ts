@@ -63,6 +63,7 @@ export const textButton = style({
   padding: 0,
   cursor: 'pointer',
   color: vars.color.text.primary,
+  fontFamily: vars.typography.fontFamily,
   fontWeight: vars.typography.fontWeight.bold,
   fontSize: vars.typography.fontSize.subtitleSmall,
   lineHeight: vars.typography.lineHeight.subtitleSmall,
