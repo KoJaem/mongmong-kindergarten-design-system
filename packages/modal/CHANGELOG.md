@@ -1,5 +1,13 @@
 # @kojaem/modal
 
+## 0.1.4
+
+### Patch Changes
+
+- d6b742d: Match Figma dark mode: Modal title/description use `text.inversePrimary`/`text.inverseSecondary`, and the neutral weak Button label uses `text.inverseSecondary`, so they stay readable on their light backgrounds.
+- Updated dependencies [f9278a5]
+  - @kojaem/tokens@0.2.2
+
 ## 0.1.3
 
 ### Patch Changes

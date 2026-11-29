@@ -1,5 +1,12 @@
 # @kojaem/card
 
+## 0.1.3
+
+### Patch Changes
+
+- Updated dependencies [f9278a5]
+  - @kojaem/tokens@0.2.2
+
 ## 0.1.2
 
 ### Patch Changes
