@@ -1,0 +1,12 @@
+/* Storybook에서만 쓴다. 배포 패키지에는 글꼴 파일이 없고 앱이 직접 불러온다 (SIL OFL 1.1, Monad ABXY) */
+@font-face {
+  font-family: "MonaS12";
+  src: url("/fonts/MonaS12.woff2") format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "MonaS12";
+  src: url("/fonts/MonaS12-Bold.woff2") format("woff2");
+  font-weight: 700;
+}

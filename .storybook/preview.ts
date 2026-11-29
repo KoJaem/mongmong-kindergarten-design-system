@@ -4,6 +4,7 @@ import 'sanitize.css/typography.css';
 // Defines the `--mkds-*` custom properties that components reference. Without this the
 // vanilla-extract bridge resolves to undefined vars and spacing/radius/typography collapse.
 import '@kojaem/tokens/styles.css';
+import './fonts.css';
 
 import type { Preview } from '@storybook/react';
 
