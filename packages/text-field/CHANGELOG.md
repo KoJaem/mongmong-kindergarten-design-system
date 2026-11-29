@@ -1,5 +1,11 @@
 # @kojaem/text-field
 
+## 0.2.2
+
+### Patch Changes
+
+- 38d8481: Fix unreadable `TextField` text in the dark theme: the field background is light in both themes, so the value now uses `text.inversePrimary` and the placeholder `text.inverseTertiary`.
+
 ## 0.2.1
 
 ### Patch Changes
