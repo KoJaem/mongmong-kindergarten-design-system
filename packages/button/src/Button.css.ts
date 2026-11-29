@@ -115,6 +115,8 @@ export const button = recipe({
         backgroundColor: vars.color.fill.neutralWeak,
         color: vars.color.text.primary,
         selectors: {
+          // 다크 테마에서 neutralWeak 배경은 밝은 색이라 Figma처럼 inverse 글자를 쓴다
+          '[data-theme="dark"] &': { color: vars.color.text.inverseSecondary },
           '&:hover, &:active': { backgroundColor: vars.color.fill.pressed },
         },
       },
