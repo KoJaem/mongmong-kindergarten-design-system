@@ -1,5 +1,31 @@
 # @kojaem/mongmong
 
+## 0.0.11
+
+### Patch Changes
+
+- d6b742d: Match Figma dark mode: Modal title/description use `text.inversePrimary`/`text.inverseSecondary`, and the neutral weak Button label uses `text.inverseSecondary`, so they stay readable on their light backgrounds.
+- f9278a5: Use the Figma font `MonaS12` (with system font fallbacks) for `typography.fontFamily` instead of overriding it with system fonts. Apps load the font file themselves. DatePicker calendar buttons and the TopNavigation text button no longer fall back to the browser default button font.
+- Updated dependencies [d6b742d]
+- Updated dependencies [f9278a5]
+  - @kojaem/modal@0.1.4
+  - @kojaem/button@1.1.3
+  - @kojaem/tokens@0.2.2
+  - @kojaem/date-picker@0.2.2
+  - @kojaem/top-navigation@0.1.3
+  - @kojaem/bottom-sheet@0.1.5
+  - @kojaem/result@0.1.3
+  - @kojaem/asset@0.1.2
+  - @kojaem/card@0.1.3
+  - @kojaem/checkbox@0.1.2
+  - @kojaem/chip@0.1.4
+  - @kojaem/grid-list@0.1.4
+  - @kojaem/list-row@0.1.2
+  - @kojaem/popover@0.2.2
+  - @kojaem/tab-bar@0.1.3
+  - @kojaem/text-field@0.2.3
+  - @kojaem/toast@0.1.2
+
 ## 0.0.10
 
 ### Patch Changes

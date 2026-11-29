@@ -1,5 +1,13 @@
 # @kojaem/date-picker
 
+## 0.2.2
+
+### Patch Changes
+
+- f9278a5: Use the Figma font `MonaS12` (with system font fallbacks) for `typography.fontFamily` instead of overriding it with system fonts. Apps load the font file themselves. DatePicker calendar buttons and the TopNavigation text button no longer fall back to the browser default button font.
+- Updated dependencies [f9278a5]
+  - @kojaem/tokens@0.2.2
+
 ## 0.2.1
 
 ### Patch Changes
