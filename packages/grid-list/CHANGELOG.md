@@ -1,5 +1,11 @@
 # @kojaem/grid-list
 
+## 0.1.5
+
+### Patch Changes
+
+- b2a6355: GridList columns use `minmax(0, 1fr)` so a long item label is cut with an ellipsis instead of widening its column and pushing the grid past the screen edge.
+
 ## 0.1.4
 
 ### Patch Changes
